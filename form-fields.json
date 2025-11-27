@@ -1,0 +1,104 @@
+{
+  "capturedAt": "2025-11-27T07:21:04.395Z",
+  "fields": [
+    {
+      "tag": "P-DROPDOWN",
+      "formControlName": "selectedState",
+      "id": null,
+      "name": null,
+      "placeholder": null,
+      "label": null,
+      "type": null,
+      "classes": "p-element p-inputwrapper ng-untouched ng-pristine ng-valid",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "optionlabel": "stateName",
+        "styleclass": "w-full",
+        "optionvalue": "stateId",
+        "inputid": "float-label"
+      }
+    },
+    {
+      "tag": "P-DROPDOWN",
+      "formControlName": "selectedDistrict",
+      "id": null,
+      "name": null,
+      "placeholder": null,
+      "label": null,
+      "type": null,
+      "classes": "p-element p-inputwrapper ng-untouched ng-pristine",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "optionlabel": "districtName",
+        "optionvalue": "districtId",
+        "styleclass": "w-full",
+        "inputid": "float-label"
+      }
+    },
+    {
+      "tag": "P-MULTISELECT",
+      "formControlName": "selectedSectors",
+      "id": null,
+      "name": null,
+      "placeholder": "Sector",
+      "label": "Sector",
+      "type": null,
+      "classes": "p-element p-inputwrapper ng-untouched ng-pristine ng-valid",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "styleclass": "w-full",
+        "inputid": "sectors",
+        "optionlabel": "value",
+        "optionvalue": "generalKvId"
+      }
+    },
+    {
+      "tag": "P-MULTISELECT",
+      "formControlName": "selectedNgoTypes",
+      "id": null,
+      "name": null,
+      "placeholder": "NPO Type",
+      "label": "NPO Type",
+      "type": null,
+      "classes": "p-element p-inputwrapper ng-untouched ng-pristine ng-valid",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "styleclass": "w-full",
+        "optionlabel": "value",
+        "inputid": "ngoTypes",
+        "optionvalue": "generalKvId"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "formControlName": "npoName",
+      "id": "username",
+      "name": null,
+      "placeholder": null,
+      "label": null,
+      "type": null,
+      "classes": "p-inputtext p-component p-element ng-untouched ng-pristine ng-valid",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "pinputtext": "",
+        "maxlength": "100"
+      }
+    },
+    {
+      "tag": "INPUT",
+      "formControlName": "uniqueId",
+      "id": "uniqueId",
+      "name": null,
+      "placeholder": null,
+      "label": null,
+      "type": null,
+      "classes": "p-inputtext p-component p-element ng-untouched ng-pristine ng-valid",
+      "attributes": {
+        "_ngcontent-ng-c3673386529": "",
+        "pinputtext": "",
+        "maxlength": "15",
+        "minlength": "15"
+      }
+    }
+  ]
+}
