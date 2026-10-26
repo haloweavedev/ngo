@@ -1,0 +1,12 @@
+
+# Pre-Linux snapshot: generated files and local credentials
+node_modules/
+.next/
+dist/
+.turbo/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+!.env.sample
